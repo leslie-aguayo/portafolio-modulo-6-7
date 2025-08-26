@@ -1,0 +1,26 @@
+# Maven / Java
+target/
+*.class
+*.log
+hs_err_pid*
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# SO
+.DS_Store
+Thumbs.db
+
+# JMeter (resultados pesados)
+jmeter/results/
+# Si necesitas evidencias, súbelas comprimidas en /evidencias (ver paso 4)
+evidencias/*.zip
+
+# Node json-server (por si creas algo local)
+node_modules/
+npm-debug.log*
